@@ -1,0 +1,7 @@
+{
+  "name": "Fun Flick",
+  "description": "Short-form video platform featuring full-screen immersive video feed, interactive comments, creator profiles, and video creation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
